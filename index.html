@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5f0">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="MyLife для Android и Windows. Планируйте день, ведите бюджет и собирайте любимое. Работает без сети, с резервными копиями и синхронизацией через Google Drive.">
+  <title>MyLife — личный план, бюджет и коллекции</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержанию</a>
+<header class="wrap masthead">
+  <a class="brand" href="./index.html" aria-label="MyLife, главная">
+    <svg viewBox="0 0 40 40" width="40" height="40" aria-hidden="true">
+      <rect width="40" height="40" rx="13" fill="#2e2d2b"/>
+      <circle cx="25" cy="13" r="4.5" fill="#f7f5f0"/>
+      <path d="M6 25 15 12 22 22 26 18 34 27H6M11 31h17" fill="none" stroke="#f7f5f0" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+    </svg>MyLife
+  </a>
+  <nav aria-label="Основные страницы">
+    <a href="./index.html" aria-current="page">Обзор</a>
+    <a href="./privacy.html">Конфиденциальность</a>
+    <a href="./terms.html">Условия</a>
+  </nav>
+</header>
+<main class="wrap" id="main">
+  <section class="hero" aria-labelledby="intro">
+    <svg class="panorama" viewBox="0 0 1200 540" preserveAspectRatio="xMaxYMid slice" role="img" aria-labelledby="scenery">
+      <title id="scenery">Вечер у горного озера. Солнечная дорожка проходит между двумя лесистыми берегами.</title>
+      <defs>
+        <linearGradient id="sky" x2="0" y2="1">
+          <stop stop-color="#94836e"/><stop offset=".42" stop-color="#dfb583"/>
+          <stop offset=".79" stop-color="#ffdeab"/><stop offset="1" stop-color="#faebc8"/>
+        </linearGradient>
+        <linearGradient id="water" x2=".05" y2="1">
+          <stop stop-color="#fce4b4"/><stop offset=".58" stop-color="#afa082"/>
+          <stop offset="1" stop-color="#5d6558"/>
+        </linearGradient>
+        <linearGradient id="shadow" x2="0" y2="1">
+          <stop stop-color="#434c40" stop-opacity=".52"/>
+          <stop offset="1" stop-color="#3b463f" stop-opacity="0"/>
+        </linearGradient>
+        <path id="fir" d="M-1 2v-10l-14 4 8-12-5 2 8-14-6 3 7-13-4 1 5-11-3 1 5-20 5 19-3-1 6 14-4-2 6 13-5-2 7 12-5-2 8 13-13-4V2Z"/>
+        <g id="grove">
+          <use href="#fir" transform="translate(0) scale(.57 .68)"/>
+          <use href="#fir" transform="translate(10) scale(.68 .48)"/>
+          <use href="#fir" transform="translate(20) scale(.78 .96)"/>
+          <use href="#fir" transform="translate(30) scale(.55 .71)"/>
+          <use href="#fir" transform="translate(40) scale(.42 .53)"/>
+          <use href="#fir" transform="translate(50) scale(.8 .88)"/>
+          <use href="#fir" transform="translate(59) scale(.62 .58)"/>
+        </g>
+        <path id="bird" d="M-13-3Q-4-3 0 4Q3-2 12-4" fill="none" stroke="#514b3d" stroke-width="2.6" stroke-linecap="round"/>
+      </defs>
+      <path fill="url(#sky)" d="M0 0h1200v325H0z"/>
+      <g fill="#fff0c3">
+        <circle cx="925" cy="149" r="145" opacity=".09"/>
+        <circle cx="925" cy="149" r="113" opacity=".12"/>
+        <circle cx="925" cy="149" r="82" opacity=".18"/>
+        <circle cx="925" cy="149" r="55"/>
+      </g>
+      <path fill="#fff0cf" opacity=".34" d="M559 83q76-14 118-1 37-5 61 5l-175 1ZM995 118q41-17 75-6 52-14 117 7ZM791 169q40-10 83-1l37 4H756Z"/>
+      <use href="#bird" transform="translate(760 71) rotate(8)"/>
+      <use href="#bird" transform="translate(723 96) scale(.75)"/>
+      <use href="#bird" transform="translate(796 100) rotate(-13) scale(.6)"/>
+      <path fill="#c29f79" d="M409 265 510 184 598 210 656 153 733 212 797 163 830 201 846 194 924 244 977 189 1004 200 1090 134 1200 228V325H409Z"/>
+      <path fill="#a58c70" d="M315 212 479 163 522 204 630 102 655 137 670 131 733 194 755 190 809 248 844 237 922 295 988 230 1012 236 1107 111 1150 156 1200 120V325H315Z"/>
+      <path fill="#f1d6a6" d="M554 174 630 102 655 137 670 131 733 194 670 151 677 171 651 149 644 153 630 124 604 163 607 145ZM1053 181 1107 111 1150 156 1111 133 1122 164 1098 140 1087 165 1087 153Z"/>
+      <path fill="#856f5b" d="m630 124-18 71-64 46-19-26 78-70-3 18Zm478 9 14 31-11-30 39 22 50 67-42 3-44-34-24-34 8-18Z"/>
+      <path fill="#756e5b" d="M380 201Q526 179 631 235T796 277L887 324H380ZM942 324Q965 297 1010 290T1125 231L1200 205V324Z"/>
+      <path fill="#5b6050" d="M430 197Q540 174 665 258L714 279Q777 282 818 307L870 325H430ZM971 325Q1019 309 1062 286L1123 273 1200 236V327Z"/>
+      <path fill="url(#water)" d="M0 324h1200v216H0z"/>
+      <path fill="url(#shadow)" d="M380 324H865L781 353 703 367 634 390 571 447H380ZM967 324H1200V451L1106 393 1092 357Z"/>
+      <path fill="none" stroke="#ffedb8" stroke-linecap="round" stroke-width="3" d="M909 327h30m-24 5h18m-36 5h51m-46 6h35m-21 6h37m-65 8h29m10 1h17m-39 7h34m-53 8h67m-50 9h24m10 0h15m-54 10h37m-11 8h31m-70 9h19m11 0h27m-40 13h48m-36 13h30m-50 14h23m17 0h17m-47 15h39m-15 16h21m-58 19h25"/>
+      <path fill="none" stroke="#ffedc4" opacity=".56" stroke-width="1.6" d="M716 354h95m-49 7h36m234-19h57m-85 31h37M735 423h71m207 18h45m-207-88h12m114 61h37m-193 53h40m-35 13h65m-94 12h39"/>
+      <g fill="#414a3e">
+        <path d="M320 244 587 250 712 324 769 369 851 386 764 394 579 369 320 376ZM987 368 1041 359 1123 300 1200 280V372Z"/>
+        <use href="#grove" transform="translate(620 297) rotate(19) scale(1.1)"/>
+        <use href="#grove" transform="translate(683 324) rotate(22) scale(.85)"/>
+        <use href="#grove" transform="translate(722 346) rotate(18) scale(.66)"/>
+        <use href="#grove" transform="translate(758 369) rotate(8) scale(.45)"/>
+        <use href="#grove" transform="translate(784 375) rotate(7) scale(.31)"/>
+        <use href="#grove" transform="translate(1021 366) rotate(-7) scale(.36)"/>
+        <use href="#grove" transform="translate(1043 361) rotate(-20) scale(.64)"/>
+        <use href="#grove" transform="translate(1074 343) rotate(-19) scale(1.08)"/>
+        <use href="#grove" transform="translate(1130 307) rotate(-4) scale(1.49)"/>
+      </g>
+      <path fill="#343b33" d="M835 416h37l-7 6h-23Z"/>
+      <path fill="#fff1cc" d="M856 413h-17l17-34Zm3 0v-24l11 24Z"/>
+      <path fill="#262e28" d="M0 239 512 244 655 350 751 435 814 456 749 478 855 524 869 540H0ZM984 540 1103 483 1007 462 1100 425 1166 367 1200 360V540Z"/>
+      <g fill="#262e28">
+        <use href="#grove" transform="translate(514 352) scale(2.8)"/>
+        <use href="#grove" transform="translate(629 409) scale(1.85 2.3)"/>
+        <use href="#grove" transform="translate(699 443) scale(1.2)"/>
+        <use href="#grove" transform="translate(736 448) scale(.7)"/>
+        <use href="#grove" transform="translate(1042 451) scale(.74)"/>
+        <use href="#grove" transform="translate(1081 438) scale(1.1 1.55)"/>
+        <use href="#grove" transform="translate(1130 416) scale(1.86 2.32)"/>
+        <use href="#fir" transform="translate(1189 395) scale(2.6 3.2)"/>
+      </g>
+    </svg>
+    <div class="hero-copy">
+      <p class="eyebrow">Android <span>·</span> Windows</p>
+      <h1 id="intro">Мой день.<br>Мой мир.</h1>
+      <p class="lead">MyLife помогает планировать дела, вести бюджет и собирать любимые книги, фильмы и музыку в одном месте.</p>
+      <a class="button" href="#backup">Как сохранить данные <span aria-hidden="true">↓</span></a>
+    </div>
+  </section>
+  <section class="features" aria-label="Возможности MyLife">
+    <div>
+      <svg class="icon" viewBox="0 0 32 32" aria-hidden="true">
+        <rect x="4" y="5" width="24" height="23" rx="5"/><path d="M4 12h24M10 3v5m12-5v5M11 20l3 3 7-7"/>
+      </svg>
+      <h2>Планы и цели</h2>
+      <p>Разбейте цель на шаги и выберите, с чего начать сегодня. За каждое выполненное дело вы получаете 10 очков опыта.</p>
+    </div>
+    <div>
+      <svg class="icon" viewBox="0 0 32 32" aria-hidden="true">
+        <path d="M26 11V8a3 3 0 0 0-3-3H8a4 4 0 0 0 0 8h20v12a2 2 0 0 1-2 2H8a4 4 0 0 1-4-4V9M28 18h-6a2 2 0 0 0 0 4h6M10 9h11"/>
+      </svg>
+      <h2>Бюджет недели</h2>
+      <p>Записывайте покупки, доходы и переводы между счетами. В любой момент видно, сколько ещё можно потратить в пределах лимита.</p>
+    </div>
+    <div>
+      <svg class="icon" viewBox="0 0 32 32" aria-hidden="true">
+        <rect x="3.5" y="5" width="6" height="22" rx="1.5"/><rect x="9.5" y="5" width="6" height="22" rx="1.5"/><path d="M17 7l5-2 7 20-5 2zM4 21h11"/>
+      </svg>
+      <h2>Личная полка</h2>
+      <p>Сохраните фильм с обложкой, трек из поездки или книгу с заметкой. Соберите несколько топов и расставьте любимое по порядку.</p>
+    </div>
+  </section>
+  <section class="backup" id="backup" aria-labelledby="backup-title">
+    <div>
+      <p class="eyebrow">Хранение данных</p>
+      <h2 id="backup-title">Сначала<br>на устройстве</h2>
+      <p>Основные разделы MyLife работают без интернета и регистрации. Записи хранятся в зашифрованной базе на вашем телефоне или компьютере.</p>
+      <p>В советнике вы выбираете, какие сведения обсудить с ИИ. Перед отправкой можно проверить вопрос и данные или отменить запрос.</p>
+      <a class="text-link" href="./privacy.html">Как MyLife защищает данные <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="options">
+      <h3>Копия в файле</h3>
+      <p>В разделе «Копии и Google Drive» создайте файл <code>.mylife</code>. Сохраните код восстановления отдельно. С файлом и кодом можно перенести записи на другое устройство.</p>
+      <hr>
+      <h3>Синхронизация через Google Drive</h3>
+      <p>Если захотите связать Android и Windows, подключите один аккаунт Google на обоих устройствах. MyLife запрашивает доступ только к своей скрытой папке для обмена зашифрованными копиями.</p>
+      <a class="text-link" href="./privacy.html#drive">Подробнее о разрешении Google <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+</main>
+<footer class="wrap footer">
+  <a class="wordmark" href="./index.html">MyLife</a>
+  <div>
+    <a href="./privacy.html">Политика конфиденциальности</a>
+    <a href="./terms.html">Условия использования</a>
+    <a href="./privacy.html#contact">Поддержка</a>
+  </div>
+</footer>
+</body>
+</html>
