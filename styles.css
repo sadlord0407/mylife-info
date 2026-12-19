@@ -1,0 +1,155 @@
+:root {
+  --linen: #f7f5f0;
+  --paper: #fffefa;
+  --parchment: #e8e2d6;
+  --sand: #d6cbb9;
+  --taupe: #8c857b;
+  --ink: #2e2d2b;
+  --quiet: #605a51;
+  color-scheme: light;
+  font: 100%/1.6 system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: var(--linen);
+  color: var(--ink);
+  scroll-padding-top: 2rem;
+}
+
+* { box-sizing: border-box }
+body, h1, h2, h3, p { margin: 0 }
+h1, h2, h3, .wordmark, .brand { font-weight: 650; line-height: 1.1; letter-spacing: -.035em }
+h1 { font-size: clamp(2rem, 5.4vw, 4.35rem); letter-spacing: -.055em }
+h2 { font-size: clamp(1.5rem, 2.7vw, 2.1rem) }
+h3 { font-size: 1.2rem; line-height: 1.25 }
+p, li { color: var(--quiet); text-wrap: pretty }
+strong, a { color: var(--ink) }
+a { text-underline-offset: .2em; text-decoration-thickness: .07em }
+a:hover { text-decoration-thickness: .13em }
+a:focus-visible { outline: 3px solid currentColor; outline-offset: .27rem; border-radius: .15rem }
+code { font-size: .93em; overflow-wrap: anywhere }
+hr { height: 1px; margin: 1.6rem 0; border: 0; background: var(--parchment) }
+.wrap { width: min(74rem, 90%); margin-inline: auto }
+.skip { position: absolute; left: 1rem; top: .75rem; background: var(--paper); padding: .6rem; z-index: 5 }
+.skip:not(:focus) { transform: translateY(-160%) }
+.masthead, .brand, .masthead nav, .footer, .footer div {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.masthead, .footer { justify-content: space-between; gap: 1.2rem }
+.masthead { padding-block: 1.9rem }
+.brand, .wordmark { gap: .65rem; font-size: 1.5rem; text-decoration: none }
+.masthead nav, .footer div { gap: .75rem clamp(1.2rem, 3vw, 2.4rem); font-size: .925rem }
+.masthead nav a, .footer div a, .contents a { color: var(--quiet); text-decoration: none }
+.masthead nav a { padding-block: .45rem }
+.masthead nav a[aria-current] { color: var(--ink); font-weight: 650 }
+.masthead a:hover, .footer div a:hover, .contents a:hover { color: var(--ink); text-decoration: underline }
+.eyebrow { font-size: .765rem; font-weight: 650; text-transform: uppercase; letter-spacing: .125em }
+.eyebrow span { margin-inline: .35rem }
+.lead { font-size: clamp(1.06rem, 1.65vw, 1.24rem); line-height: 1.55 }
+
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: 2rem;
+  background: #292925;
+  box-shadow: 0 12px 24px #544c3d13;
+}
+.panorama, .hero::after { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -2 }
+.hero::after {
+  content: "";
+  z-index: -1;
+  background: linear-gradient(90deg, #292925 4%, #292925f5 24%, #292925bb 39%, transparent 62%);
+}
+.hero-copy { padding: clamp(3rem, 5.2vw, 4.35rem) 6%; color: var(--linen) }
+.hero-copy h1 { font-size: clamp(3.7rem, 6.65vw, 5.45rem); line-height: .99; margin: 1.35rem 0 }
+.hero-copy p { color: #f8f2e8 }
+.hero-copy .eyebrow { color: var(--sand) }
+.hero-copy .lead { max-width: min(25rem, 48%) }
+.button, .text-link { display: inline-flex; align-items: center; font-weight: 600; gap: .7rem }
+.button {
+  margin-top: 2rem;
+  background: var(--linen);
+  font-size: .97rem;
+  padding: .78rem 1.25rem;
+  border-radius: 2rem;
+  text-decoration: none;
+}
+.button span, .text-link span { font-size: 1.28em; line-height: 1 }
+.button:hover { background: var(--parchment) }
+.button:focus-visible { outline-color: white; border-radius: 2rem }
+.text-link { margin-top: 1rem; font-size: .96rem }
+.features, .backup { display: grid; gap: clamp(2rem, 4.7vw, 4rem) }
+.features { grid-template-columns: repeat(3, 1fr); padding: clamp(3rem, 6vw, 5rem) 4% }
+.features h2 { font-size: 1.54rem; margin: 1rem 0 .7rem }
+.icon { width: 2rem; height: 2rem; display: block; fill: none; stroke: currentColor; stroke-width: 1.85; stroke-linejoin: round; stroke-linecap: round }
+.backup {
+  background: var(--parchment);
+  border-radius: 2rem;
+  align-items: center;
+  grid-template-columns: 1fr 1.25fr;
+  padding: 4%;
+}
+.backup h2 { font-size: clamp(2rem, 3.7vw, 3rem); margin: .95rem 0 1.35rem }
+.backup h3 { margin-bottom: .55rem }
+.backup p + p { margin-top: .85rem }
+.options { background: var(--paper); border-radius: 1.5rem; padding: clamp(1.6rem, 3.2vw, 2.6rem) }
+.footer { border-top: 1px solid var(--sand); margin-top: 4rem; padding-block: 2rem 3rem }
+.wordmark { font-size: 1.23rem }
+
+.document {
+  display: grid;
+  grid-template-columns: minmax(13rem, 1fr) minmax(0, 44rem);
+  column-gap: 5%;
+  align-items: start;
+  padding: 0 4%;
+}
+.heading { grid-column: 1 / -1; padding: clamp(2.4rem, 6vw, 5rem) 0 3rem; border-bottom: 1px solid var(--sand); margin-bottom: 3rem }
+.heading h1 { margin: 1rem 0 1.4rem; overflow-wrap: anywhere; hyphens: auto }
+.heading .lead { max-width: 40em }
+.contents { position: sticky; top: 2rem; display: grid; justify-items: start; gap: .65rem; font-size: .97rem }
+.document article { font-size: 1.065rem }
+.document section + section { border-top: 1px solid var(--parchment); margin-top: 2.25rem; padding-top: 2.25rem }
+.document h3 { margin-top: 1.6rem }
+.document p:not(.eyebrow), .document li { margin-top: .9rem; color: #49453e }
+.document ul, .document ol { margin: 0; padding-left: 1.4rem }
+.document li { padding-inline-start: .25rem }
+.document li::marker { color: var(--quiet); font-weight: 650 }
+
+@media (max-width: 64rem) {
+  .hero::after { background: linear-gradient(90deg, #292925 1%, #292925dd 33%, #2929258c 49%, transparent 69%) }
+  .hero-copy .lead { max-width: 50% }
+  .features, .document { padding-inline: 1% }
+  .features { gap: 1.5rem }
+  .document { column-gap: 3% }
+  .heading h1 { font-size: 4.9vw }
+}
+
+@media (max-width: 48rem) {
+  .masthead { flex-direction: column; align-items: flex-start; gap: .7rem; padding-block: 1.4rem 1rem }
+  .masthead nav { width: 100%; justify-content: space-between; gap: .5rem; font-size: clamp(.79rem, 3.55vw, .98rem) }
+  .brand svg { width: 32px; height: 32px }
+  .brand { font-size: 1.37rem }
+  .hero, .backup { border-radius: 1.5rem }
+  .hero { --height: min(62vw, 20rem); padding-top: calc(var(--height) - 1.5rem) }
+  .panorama { height: var(--height) }
+  .hero::after { height: var(--height); background: linear-gradient(transparent 61%, #292925 100%) }
+  .hero-copy { padding: 0 7% 2rem }
+  .hero-copy h1 { margin-block: .8rem 1rem; font-size: clamp(2.75rem, 12vw, 4rem) }
+  .hero-copy .lead { max-width: 27rem }
+  .button { margin-top: 1.45rem; font-size: .935rem }
+  .features, .backup, .document { grid-template-columns: minmax(0, 1fr) }
+  .features { gap: 2rem; padding: 2.6rem 2% }
+  .features > div { display: grid; grid-template-columns: 2.6rem 1fr; gap: .55rem .7rem }
+  .features p { grid-column: 2 }
+  .features h2 { align-self: center; font-size: 1.38rem; margin: 0 }
+  .backup { padding: 2rem 1rem 1rem }
+  .backup > :first-child { padding-inline: .5rem }
+  .options { border-radius: 1rem; padding: 1.25rem }
+  .heading { padding: 1.75rem 0; margin-bottom: 1.5rem }
+  .heading h1 { font-size: clamp(1.45rem, 7.45vw, 3.2rem) }
+  .contents { position: static; margin-bottom: 2.25rem; padding: 1.2rem; border-radius: 1.2rem; background: var(--parchment) }
+  .contents a { color: var(--ink) }
+  .document article { font-size: 1rem; overflow-wrap: anywhere }
+  .footer { margin-top: 2.75rem; padding-bottom: 2rem }
+  .footer div { flex-direction: column; align-items: flex-start; width: 100% }
+}
